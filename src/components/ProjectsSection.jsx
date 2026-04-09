@@ -74,7 +74,25 @@ const projects = [
     demoUrl: "https://shriharini1809.github.io/quiz-application-js/",
     githubUrl: "https://github.com/Shriharini1809/quiz-application-js",
   },
-
+  {
+    id: 9,
+    title: "Student Performance Prediction",
+    description: "Student Performance Prediction using Machine Learning",
+    image: "/projects/student_prediction.png",
+    tags: ["Python", "Machine Learning"],
+    demoUrl: "https://student-performance-analysis-1tai.onrender.com/",
+    githubUrl: "https://github.com/Shriharini1809/student-performance-analysis",
+  },
+  {
+    id: 10,
+    title: "Alumini Management System",
+    description: "A Web Application for managing alumni data, events, and communications, built with python and Flask",
+    image: "/projects/student-performance.png",
+    tags: ["Python", "Flask","HTML","CSS"],
+    demoUrl: "https://alumini-management.onrender.com/",
+    githubUrl: "https://github.com/Shriharini1809/alumini-management",
+  },
+ 
 ];
 
 export const ProjectsSection = () => {
