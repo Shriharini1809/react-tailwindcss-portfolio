@@ -87,7 +87,7 @@ const projects = [
     id: 10,
     title: "Alumini Management System",
     description: "A Web Application for managing alumni data, events, and communications, built with python and Flask",
-    image: "/projects/student-performance.png",
+    image: "/projects/alumini_img.png",
     tags: ["Python", "Flask","HTML","CSS"],
     demoUrl: "https://alumini-management.onrender.com/",
     githubUrl: "https://github.com/Shriharini1809/alumini-management",
