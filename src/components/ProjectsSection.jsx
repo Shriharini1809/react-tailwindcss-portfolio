@@ -92,6 +92,15 @@ const projects = [
     demoUrl: "https://alumini-management.onrender.com/",
     githubUrl: "https://github.com/Shriharini1809/alumini-management",
   },
+  {
+    id: 11,
+    title: "Real Time Chat Application",
+    description: "A real-time chat application built with Node.js,Express and socket.io that allows users to communicate instantly in a chat room environment.",
+    image: "/projects/real_time.png",
+    tags: ["Node.js","Express","Javascript"],
+    demoUrl: "https://real-time-chat-application-three-chi.vercel.app/",
+    githubUrl: "https://github.com/Shriharini1809/real-time-chat-application",
+  },
  
 ];
 

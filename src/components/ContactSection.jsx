@@ -111,17 +111,17 @@ export const ContactSection = () => {
 
               <div className="flex space-x-4 justify-center">
 
-                <a href="#" target="_blank" rel="noopener noreferrer"
+                <a href="https://www.linkedin.com/in/shri-harini-144920309/" target="_blank" rel="noopener noreferrer"
                   className="p-3 rounded-full bg-primary/10 hover:bg-blue-500/20 transition">
                   <FaLinkedin className="text-blue-600 text-lg" />
                 </a>
 
-                <a href="#" target="_blank" rel="noopener noreferrer"
+                <a href="https://www.instagram.com/_designer_shri_/" target="_blank" rel="noopener noreferrer"
                   className="p-3 rounded-full bg-primary/10 hover:bg-pink-500/20 transition">
                   <FaInstagram className="text-pink-500 text-lg" />
                 </a>
 
-                <a href="#" target="_blank" rel="noopener noreferrer"
+                <a href="https://www.behance.net/shriharinidesigner" target="_blank" rel="noopener noreferrer"
                   className="p-3 rounded-full bg-primary/10 hover:bg-blue-400/20 transition">
                   <FaBehance className="text-blue-400 text-lg" />
                 </a>
@@ -151,7 +151,7 @@ export const ContactSection = () => {
                   name="name"
                   required
                   className="w-full px-4 py-3 rounded-md border border-input bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary"
-                  placeholder="Shri Harini..."
+                  placeholder="Your Name..."
                 />
               </div>
 
